@@ -338,7 +338,7 @@ s, del, .cm-strikethrough {
 }
 
 .callout[data-callout="danger"] {
-  --callout-color: 240, 240, 240;
+  --callout-color: rgb(240, 240, 240);
 }
 
 /* ============================================================
